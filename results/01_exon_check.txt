@@ -1,0 +1,39 @@
+hg38 NM_020886.4 - nexons 25
+   exon 19 113806489-113806584 96 bp
+hg38 NM_001346258.2 - nexons 24
+hg38 exons in long only: [(113806489, 113806584, 96)] short only: []
+hg19 NM_020886.4 - nexons 25
+   exon 19 113677211-113677306 96 bp
+hg19 NM_001346258.2 - nexons 24
+hg19 exons in long only: [(113677211, 113677306, 96)] short only: []
+Ensembl ENST00000003302 USP28-201 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000696973 USP28-217 protein_coding is_canonical 1 has exon ENSE00001106032
+Ensembl ENST00000696972 USP28-216 nonsense_mediated_decay is_canonical 0 has exon ENSE00003969109
+Ensembl ENST00000538224 USP28-206 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000881762 USP28-219 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000881764 USP28-221 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000881766 USP28-223 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000881767 USP28-224 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000881768 USP28-225 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000881770 USP28-227 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000881772 USP28-229 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000926118 USP28-232 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000926122 USP28-236 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000947932 USP28-242 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000947933 USP28-243 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000947934 USP28-244 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000947935 USP28-245 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000947936 USP28-246 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000947937 USP28-247 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00000947938 USP28-248 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00001045319 USP28-255 nonsense_mediated_decay is_canonical 0 has exon ENSE00003969109
+Ensembl ENST00001045320 USP28-256 nonsense_mediated_decay is_canonical 0 has exon ENSE00003969109
+Ensembl ENST00001045321 USP28-257 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00001045322 USP28-258 nonsense_mediated_decay is_canonical 0 has exon ENSE00003969109
+Ensembl ENST00001045323 USP28-259 protein_coding is_canonical 0 has exon ENSE00001106032
+Ensembl ENST00001045324 USP28-260 nonsense_mediated_decay is_canonical 0 has exon ENSE00003969109
+Ensembl ENST00001045326 USP28-261 nonsense_mediated_decay is_canonical 0 has exon ENSE00003969109
+Ensembl ENST00001045329 USP28-264 nonsense_mediated_decay is_canonical 0 has exon ENSE00003969109
+Ensembl ENST00001124363 USP28-288 nonsense_mediated_decay is_canonical 0 has exon ENSE00003969109
+Ensembl ENST00001124365 USP28-290 nonsense_mediated_decay is_canonical 0 has exon ENSE00003969109
+Ensembl ENST00001137825 USP28-291 protein_coding is_canonical 0 has exon ENSE00001106032
