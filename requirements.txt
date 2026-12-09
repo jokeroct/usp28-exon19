@@ -1,1 +1,3 @@
 certifi
+pandas
+numpy

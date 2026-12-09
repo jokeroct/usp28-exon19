@@ -1,0 +1,4 @@
+segments compared: 36817; sample-segment pairs with PSI: 7747338
+Spearman(PSI, i/(i+e)) = -0.999
+Spearman(PSI, e/(i+e)) = 0.999
+Conclusion: the file labelled 'e' holds inclusion reads and 'i' holds exclusion reads
