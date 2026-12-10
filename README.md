@@ -5,7 +5,7 @@ Analysis code for a preprint by Mohan Das Adhikari (independent researcher).
 **Question.** USP28 has two main isoforms that differ by one 96-bp exon (exon 19,
 32 amino acids): long NM_020886.4 includes it, short NM_001346258.2 skips it.
 Belal et al. (Nat Commun 2025, doi:10.1038/s41467-025-66341-3) showed that the
-short isoform is the one the mitotic stopwatch needs. This project measures how
+short isoform is the one the mitotic stopwatch needs in cultured cells. This project measures how
 exon 19 inclusion (PSI) changes across human organ development, using public
 data from Mazin et al. (Nat Genet 2021).
 
@@ -28,3 +28,16 @@ Python 3.13; packages in `requirements.txt`.
     python scripts/03_check_exon19a.py > results/03_exon19a_check.txt
     python scripts/bbreg.py            # self-check of the model code
     python scripts/04_main_analysis.py
+
+## Use of AI tools
+The analysis code and the manuscript draft were written with Claude (Anthropic), an AI
+assistant, under the author's direction; the author approved each step and reviewed the
+results. The analysis plan in `docs/analysis_plan.md` was frozen (git tag `plan-frozen`)
+before the tests were run.
+
+## Data and licence
+Input data are public: per-sample splicing read counts from the evo-devo alternative
+splicing app (apps.kaessmannlab.org/alternative-splicing; Mazin et al., Nat Genet 2021,
+doi:10.1038/s41588-021-00851-w). The raw files are not redistributed here; `results/`
+holds only the exon 19 counts extracted from them. Code is released under
+the MIT licence (`LICENSE`).
