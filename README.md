@@ -1,16 +1,17 @@
 # USP28 exon 19 inclusion across human organ development
 
-Analysis code for a preprint by Mohan Das Adhikari (independent researcher).
+Analysis code for a preprint by Mohan Das Adhikari (Independent researcher).
+The final manuscript is in `manuscript/` (Word and PDF).
 
 **Question.** USP28 has two main isoforms that differ by one 96-bp exon (exon 19,
 32 amino acids): long NM_020886.4 includes it, short NM_001346258.2 skips it.
 Belal et al. (Nat Commun 2025, doi:10.1038/s41467-025-66341-3) showed that the
-short isoform is the one the mitotic stopwatch needs in cultured cells. This project measures how
+short isoform is critical for p53 stabilisation after a prolonged mitosis in cultured cells. This project measures how
 exon 19 inclusion (PSI) changes across human organ development, using public
 data from Mazin et al. (Nat Genet 2021).
 
 **Exon 19 coordinates.** hg38 chr11:113,806,489-113,806,584 (-);
-hg19 chr11:113,677,211-113,677,306. Same exon as Kaessmann segment
+hg19 chr11:113,677,211-113,677,306. By coordinates, it matches Kaessmann segment
 hum.12181.s13, VastDB HsaEX0069695 and Ensembl ENSE00001106032
 (see `results/01_exon_check.txt`).
 
@@ -33,8 +34,8 @@ Python 3.13; packages in `requirements.txt`.
 
 ## Use of AI tools
 The analysis code and the manuscript draft were written with Claude (Anthropic), an AI
-assistant, under the author's direction; the author approved each step and reviewed the
-results. The analysis plan in `docs/analysis_plan.md` was frozen (git tag `plan-frozen`)
+assistant, under the author's direction. The author analysed and reviewed the results and
+takes full responsibility for the work. The analysis plan in `docs/analysis_plan.md` was frozen (git tag `plan-frozen`)
 before the tests were run.
 
 ## Data and licence
