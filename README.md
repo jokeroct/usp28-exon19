@@ -29,6 +29,7 @@ Python 3.13; packages in `requirements.txt`.
     python scripts/bbreg.py            # self-check of the model code
     python scripts/04_main_analysis.py
     python scripts/05_figure1.py       # final Figure 1
+    python scripts/06_posthoc_checks.py  # post hoc, added after review (not in frozen plan)
 
 ## Use of AI tools
 The analysis code and the manuscript draft were written with Claude (Anthropic), an AI

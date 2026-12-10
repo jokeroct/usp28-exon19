@@ -1,0 +1,10 @@
+=== 1. Within-fetal brain trend (Spearman PSI vs weeks post-conception) ===
+primary, >=10 reads: rho=0.80, p=1.3e-07, n=30, wpc 4-20
+>=20 reads: rho=0.82, p=8.0e-07, n=24, wpc 4-20
+>=10 reads, 4-5 wpc removed: rho=0.65, p=4.3e-04, n=25, wpc 7-20
+
+=== 2. Prenatal heart vs brain ===
+Brain: n=30, wpc 4-20, median 10; 4:3, 5:2, 7:3, 8:4, 9:2, 10:1, 11:4, 12:1, 13:3, 16:2, 18:1, 19:3, 20:1
+Heart: n=34, wpc 4-19, median 10; 4:2, 5:2, 6:2, 7:3, 8:5, 9:3, 10:3, 11:4, 12:1, 13:3, 16:2, 18:1, 19:3
+Stage-adjusted model on 12 shared stages (4-19 wpc), n=61: heart logit coef +2.99 (SE 0.19), p=6.8e-57
+Heart minus brain, fitted PSI averaged over shared stages: 0.55 (95% CI 0.49 to 0.60)
