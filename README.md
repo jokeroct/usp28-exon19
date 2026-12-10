@@ -28,6 +28,7 @@ Python 3.13; packages in `requirements.txt`.
     python scripts/03_check_exon19a.py > results/03_exon19a_check.txt
     python scripts/bbreg.py            # self-check of the model code
     python scripts/04_main_analysis.py
+    python scripts/05_figure1.py       # final Figure 1
 
 ## Use of AI tools
 The analysis code and the manuscript draft were written with Claude (Anthropic), an AI
