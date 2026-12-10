@@ -1,0 +1,28 @@
+Segments and introns between exon 20 and exon 18 (hg19, minus strand):
+  113675590-113675768    179 bp  gene_id=hum.12181; segment_id=hum.12181.s11; type=EXN; position=INTERNAL
+  113675769-113677210   1442 bp  gene_id=hum.12181; segment_id=hum.12181.s12; type=INT; position=INTERNAL
+  113675769-113677210   1442 bp  gene_id=hum.12181; intron_id=hum.12181.i8
+  113675769-113678672   2904 bp  gene_id=hum.12181; intron_id=hum.12181.i9
+  113675769-113679019   3251 bp  gene_id=hum.12181; intron_id=hum.12181.i10
+  113677211-113677306     96 bp  gene_id=hum.12181; segment_id=hum.12181.s13; type=ALT; position=INTERNAL
+  113677307-113678672   1366 bp  gene_id=hum.12181; segment_id=hum.12181.s14; type=INT; position=INTERNAL
+  113677307-113678672   1366 bp  gene_id=hum.12181; intron_id=hum.12181.i11
+  113677307-113678744   1438 bp  gene_id=hum.12181; intron_id=hum.12181.i12
+  113677307-113679019   1713 bp  gene_id=hum.12181; intron_id=hum.12181.i13
+  113678673-113678744     72 bp  gene_id=hum.12181; segment_id=hum.12181.s15; type=ALT; position=INTERNAL
+  113678745-113678858    114 bp  gene_id=hum.12181; segment_id=hum.12181.s16; type=ALT; position=INTERNAL
+  113678859-113679019    161 bp  gene_id=hum.12181; segment_id=hum.12181.s17; type=INT; position=INTERNAL
+  113678859-113679019    161 bp  gene_id=hum.12181; intron_id=hum.12181.i14
+  113679020-113679159    140 bp  gene_id=hum.12181; segment_id=hum.12181.s18; type=EXN; position=INTERNAL
+
+Exon 19a (Ensembl hg38 113807951-113808136, 186 bp) in hg19 = 113678673-113678858 (186 bp) = segments s15 + s16
+
+Median app PSI per organ (all ages pooled; descriptive only):
+            hum.12181.s13  hum.12181.s16
+Brain                0.43           0.11
+Cerebellum           0.55           0.25
+Heart                0.86           0.67
+Kidney               0.02           0.02
+Liver                0.03           0.02
+Ovary                0.03           0.05
+Testis               0.03           0.03

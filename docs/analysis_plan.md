@@ -1,6 +1,6 @@
 # Analysis plan (draft, to be frozen before the main analysis runs)
 
-Status: DRAFT, 9 Dec 2026. Freeze by 27 Dec 2026 with a git tag `plan-frozen`.
+Status: FROZEN, 10 Dec 2026 (git tag `plan-frozen`).
 Any change after the freeze is listed at the end with its date and reason.
 
 ## What was already seen before this plan
@@ -8,10 +8,24 @@ Any change after the freeze is listed at the end with its date and reason.
   which suggested low inclusion in early fetal brain and high inclusion in adult brain
   and in heart at all ages.
 - Read depth per organ and the sample list (step 2). No trends were computed for this plan.
+- Median PSI per organ, pooled over all ages, for exon 19 and exon 19a (step 3 check):
+  brain 0.43, cerebellum 0.55, heart 0.86, other organs 0.02-0.03.
 
 ## Question
 How does inclusion of USP28 exon 19 (96 bp, 32 aa; hg38 chr11:113,806,489-113,806,584)
 change across human organ development, and does brain change differently from other organs?
+
+## Exon 19a (checked in step 3)
+Valero et al. 2001 describe a neighbouring 62-aa exon "19a" (Ensembl, hg38
+chr11:113,807,951-113,808,136). Our exon is Valero's "19b" [Likely]. 19a does not change
+how our PSI is counted: every junction that skips our exon is counted as exclusion,
+whichever exon it starts from. Our PSI means "19b-containing transcripts / all", with or
+without 19a. 19a PSI (segment s16) is reported descriptively only.
+
+## Novelty claim
+Exon 19 PSI values for these samples already sit inside the Mazin et al. 2021 genome-wide
+dataset (and VastDB). The claim is a first focused analysis of this exon across
+development, not first data.
 
 ## Data
 Mazin et al., Nat Genet 2021 (Kaessmann lab), human bulk RNA-seq: 297 samples, 7 organs
@@ -63,6 +77,8 @@ Significance level 0.05, but effect sizes with CIs are the main result.
   follows cell-cycle exit or neuronal identity stays open.
 - Association with age, not causation.
 - One dataset; no independent replication in this study.
+- Short reads cannot link 19a and 19b in the same molecule, so full-length isoforms
+  (e.g. NM_020886.4 versus Ensembl USP28-217) are not resolved.
 
 ## Tools
 Python 3.13: pandas, numpy, scipy, statsmodels (beta-binomial via a custom likelihood if
