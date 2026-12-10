@@ -26,3 +26,5 @@ Python 3.13; packages in `requirements.txt`.
     python scripts/01_exon_check.py > results/01_exon_check.txt
     python scripts/02_extract_exon19.py
     python scripts/03_check_exon19a.py > results/03_exon19a_check.txt
+    python scripts/bbreg.py            # self-check of the model code
+    python scripts/04_main_analysis.py

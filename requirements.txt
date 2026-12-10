@@ -1,3 +1,6 @@
 certifi
 pandas
 numpy
+scipy
+statsmodels
+matplotlib

@@ -1,0 +1,77 @@
+Samples with >= 10 reads: 235 of 297
+postnatal    0   1
+tissue            
+Brain       30  15
+Cerebellum  32  24
+Heart       34   9
+Kidney      26   6
+Liver       12   3
+Ovary       18   0
+Testis      20   6
+Max |our PSI - app PSI| = 6.33e-05 (235 samples with app PSI)
+
+=== MAIN (min reads 10 ; betabinomial) ===
+Test 1 brain postnatal vs prenatal: n=45, logit coef 1.789 (SE 0.335), p=9.12e-08
+   PSI difference 0.417, 95% CI 0.267 to 0.543
+Test 2 organ x period (brain reference), organs without both periods dropped: ['Ovary']
+   Cerebellum:postnatal   coef +0.028 (SE 0.365) p=9.39e-01 Holm p=9.39e-01
+   Heart:postnatal        coef -1.503 (SE 0.475) p=1.54e-03 Holm p=7.71e-03
+   Kidney:postnatal       coef -1.561 (SE 0.559) p=5.21e-03 Holm p=2.08e-02
+   Liver:postnatal        coef -1.065 (SE 0.768) p=1.66e-01 Holm p=3.31e-01
+   Testis:postnatal       coef -1.160 (SE 0.592) p=5.00e-02 Holm p=1.50e-01
+Test 3 prenatal heart vs brain: coef +2.457 (SE 0.215), p=2.71e-30
+   PSI difference heart - brain 0.546, 95% CI 0.467 to 0.613
+   overdispersion s (test 2 model) = 8.2
+
+Secondary: prenatal brain Spearman(PSI, wpc) rho=0.798, p=1.30e-07, n=30
+Median PSI by organ and period:
+postnatal       0      1
+tissue                  
+Brain       0.224  0.719
+Cerebellum  0.339  0.861
+Heart       0.858  0.929
+Kidney      0.022  0.030
+Liver       0.024  0.049
+Ovary       0.030    NaN
+Testis      0.025  0.073
+
+=== SENSITIVITY: cut-off 20 reads (min reads 20 ; betabinomial) ===
+Test 1 brain postnatal vs prenatal: n=30, logit coef 1.249 (SE 0.461), p=6.76e-03
+   PSI difference 0.290, 95% CI 0.076 to 0.488
+Test 2 organ x period (brain reference), organs without both periods dropped: ['Liver', 'Ovary']
+   Cerebellum:postnatal   coef +0.481 (SE 0.446) p=2.81e-01 Holm p=5.62e-01
+   Heart:postnatal        coef -1.014 (SE 0.536) p=5.86e-02 Holm p=2.34e-01
+   Kidney:postnatal       coef -1.294 (SE 0.741) p=8.07e-02 Holm p=2.42e-01
+   Testis:postnatal       coef -0.232 (SE 0.972) p=8.11e-01 Holm p=8.11e-01
+Test 3 prenatal heart vs brain: coef +2.423 (SE 0.231), p=8.95e-26
+   PSI difference heart - brain 0.540, 95% CI 0.454 to 0.614
+   overdispersion s (test 2 model) = 7.4
+
+=== SENSITIVITY: binomial GLM (min reads 10 ; binomial) ===
+Test 1 brain postnatal vs prenatal: n=45, logit coef 2.111 (SE 0.161), p=4.15e-39
+Test 2 organ x period (brain reference), organs without both periods dropped: ['Ovary']
+   Cerebellum:postnatal   coef +0.350 (SE 0.188) p=6.24e-02 Holm p=1.04e-01
+   Heart:postnatal        coef -1.512 (SE 0.261) p=7.17e-09 Holm p=3.59e-08
+   Kidney:postnatal       coef -1.967 (SE 0.403) p=1.06e-06 Holm p=4.25e-06
+   Liver:postnatal        coef -1.220 (SE 0.627) p=5.18e-02 Holm p=1.04e-01
+   Testis:postnatal       coef -1.363 (SE 0.341) p=6.41e-05 Holm p=1.92e-04
+Test 3 prenatal heart vs brain: coef +3.049 (SE 0.077), p=0.00e+00
+
+=== SENSITIVITY: app PSI, brain mean postnatal - prenatal ===
+   0.436, bootstrap 95% CI 0.321 to 0.550, n=45
+
+=== SENSITIVITY: drop 62 high-influence samples (Cook's D > 4/n, binomial GLM) ===
+   dropped: Human.Brain.8wpc.12, Human.Brain.19wpc.29, Human.Brain.20wpc.32, Human.Brain.newborn.34, Human.Brain.olderMidAge.52, Human.Brain.senior.54, Human.Cerebellum.newborn.35, Human.Cerebellum.newborn.36, Human.Cerebellum.infant.39, Human.Cerebellum.teenager.48, Human.Cerebellum.teenager.50, Human.Cerebellum.teenager.49, Human.Cerebellum.youngAdult.53, Human.Brain.4wpc.3, Human.Brain.4wpc.1, Human.Brain.4wpc.2, Human.Brain.5wpc.4, Human.Brain.5wpc.5, Human.Brain.12wpc.21, Human.Brain.13wpc.22, Human.Brain.16wpc.25, Human.Brain.16wpc.26, Human.Brain.18wpc.27, Human.Heart.5wpc.4, Human.Heart.6wpc.5, Human.Heart.10wpc.20, Human.Heart.11wpc.22, Human.Heart.11wpc.24, Human.Heart.16wpc.33, Human.Heart.18wpc.36, Human.Heart.19wpc.37, Human.Heart.newborn.39, Human.Heart.infant.45, Human.Cerebellum.4wpc.1, Human.Cerebellum.4wpc.2, Human.Cerebellum.4wpc.3, Human.Cerebellum.5wpc.4, Human.Cerebellum.5wpc.5, Human.Cerebellum.6wpc.7, Human.Cerebellum.8wpc.13, Human.Cerebellum.8wpc.16, Human.Cerebellum.9wpc.17, Human.Cerebellum.10wpc.20, Human.Cerebellum.11wpc.22, Human.Cerebellum.11wpc.24, Human.Cerebellum.12wpc.25, Human.Cerebellum.13wpc.30, Human.Kidney.6wpc.4, Human.Kidney.10wpc.12, Human.Kidney.12wpc.17, Human.Kidney.newborn.32, Human.Kidney.newborn.33, Human.Kidney.school.40, Human.Liver.4wpc.2, Human.Liver.toddler.42, Human.Testis.6wpc.5, Human.Testis.16wpc.24, Human.Testis.infant.29, Human.Testis.infant.28, Human.Testis.toddler.31, Human.Testis.youngAdult.38, Human.Testis.youngAdult.37
+
+=== SENSITIVITY: high-influence samples removed (min reads 10 ; betabinomial) ===
+Test 1 brain postnatal vs prenatal: n=29, logit coef 2.170 (SE 0.200), p=1.93e-27
+   PSI difference 0.490, 95% CI 0.407 to 0.562
+Test 2 organ x period (brain reference), organs without both periods dropped: []
+   Cerebellum:postnatal   coef +0.377 (SE 0.249) p=1.30e-01 Holm p=3.91e-01
+   Heart:postnatal        coef -1.412 (SE 0.367) p=1.17e-04 Holm p=5.85e-04
+   Kidney:postnatal       coef -1.939 (SE 0.649) p=2.81e-03 Holm p=1.13e-02
+   Liver:postnatal        coef -1.223 (SE 0.860) p=1.55e-01 Holm p=3.91e-01
+   Testis:postnatal       coef -0.633 (SE 0.584) p=2.78e-01 Holm p=3.91e-01
+Test 3 prenatal heart vs brain: coef +3.122 (SE 0.125), p=3.17e-137
+   PSI difference heart - brain 0.648, 95% CI 0.608 to 0.683
+   overdispersion s (test 2 model) = 279.0

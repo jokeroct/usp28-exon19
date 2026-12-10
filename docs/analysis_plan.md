@@ -85,4 +85,16 @@ Python 3.13: pandas, numpy, scipy, statsmodels (beta-binomial via a custom likel
 statsmodels lacks it), matplotlib. Versions recorded in `requirements.txt`.
 
 ## Changes after freeze
-(none yet)
+Clarifications made while coding and running step 4 (10 Dec 2026). They fill gaps the
+plan left open; none changes which tests are run, the model, or the cut-offs:
+- Test 2 needs prenatal and postnatal samples in an organ. Ovary has no postnatal samples
+  in this dataset, so it is left out of test 2 (shown in the figure only). At the 20-read
+  cut-off, liver also drops out.
+- Test 3 uses all prenatal samples with organ as the only term; the reported contrast is
+  heart versus brain.
+- Jeffreys intervals use the usual edge rule: lower bound 0 when I = 0, upper bound 1 when
+  I = I + E.
+- The x-axis of the trajectory figure is stage order, not time to scale (postnatal ages
+  were not taken from the 2019 metadata).
+- Cook's distance comes from the binomial GLM, which ignores overdispersion, so it flags
+  many samples (62 of 235). The rule was applied as written.
