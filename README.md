@@ -33,9 +33,8 @@ Python 3.13; packages in `requirements.txt`.
     python scripts/06_posthoc_checks.py  # post hoc, added after review (not in frozen plan)
 
 ## Use of AI tools
-The analysis code and the manuscript draft were written with Claude (Anthropic), an AI
-assistant, under the author's direction. The author analysed and reviewed the results and
-takes full responsibility for the work. The analysis plan in `docs/analysis_plan.md` was frozen (git tag `plan-frozen`)
+I used Claude (Anthropic), an AI assistant, to write the analysis code and the draft of
+the manuscript. I analyzed and reviewed the results, and I take full responsibility for the work. The analysis plan in `docs/analysis_plan.md` was frozen (git tag `plan-frozen`)
 before the tests were run.
 
 ## Data and licence
