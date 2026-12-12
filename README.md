@@ -1,7 +1,10 @@
 # USP28 exon 19 inclusion across human organ development
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25116670.svg)](https://doi.org/10.5281/zenodo.25116670)
+
 Analysis code for a preprint by Mohan Das Adhikari (Independent researcher).
-The final manuscript is in `manuscript/` (Word and PDF).
+The final manuscript is in `manuscript/` (Word and PDF). The preprint is on Zenodo:
+https://doi.org/10.5281/zenodo.25116670
 
 **Question.** USP28 has two main isoforms that differ by one 96-bp exon (exon 19,
 32 amino acids): long NM_020886.4 includes it, short NM_001346258.2 skips it.
@@ -14,6 +17,13 @@ data from Mazin et al. (Nat Genet 2021).
 hg19 chr11:113,677,211-113,677,306. By coordinates, it matches Kaessmann segment
 hum.12181.s13, VastDB HsaEX0069695 and Ensembl ENSE00001106032
 (see `results/01_exon_check.txt`).
+
+## How to cite
+Adhikari, M. D. (2026). *USP28 exon 19 inclusion rises during human brain development*
+(Version v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25116670
+
+This DOI always points to the latest version. Version 1 alone is
+https://doi.org/10.5281/zenodo.25116671.
 
 ## Layout
 - `scripts/` numbered analysis steps, run in order from the repo root
